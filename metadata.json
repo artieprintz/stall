@@ -1,0 +1,5 @@
+{
+  "name": "StallTrack - College Order System",
+  "description": "A minimal order tracking and admin system for college stalls with QR code support.",
+  "requestFramePermissions": []
+}
