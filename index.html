@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>StallTrack - College Order System</title>
+    <title>ARTIEPRINTZ - College Order System</title>
     <script src="https://cdn.jsdelivr.net/npm/qrcode-generator@1.4.4/qrcode.min.js"></script>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
@@ -97,7 +97,7 @@
 
     <!-- Navigation -->
     <nav class="max-w-4xl mx-auto p-6 flex justify-between items-center">
-        <h1 class="text-2xl font-black text-indigo-600 tracking-tighter">STALLTRACK</h1>
+        <h1 class="text-2xl font-black text-indigo-600 tracking-tighter">ARTIEPRINTZ</h1>
         <button id="adminBtn" class="text-xs font-black text-slate-400 hover:text-indigo-600 transition-colors uppercase tracking-[0.2em]">Admin Access</button>
     </nav>
 
@@ -126,7 +126,7 @@
 
             <!-- Social Links -->
             <div class="grid grid-cols-1 gap-4 mt-12">
-                <a href="https://instagram.com" target="_blank" class="social-card card p-8 flex items-center justify-between bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 text-white shadow-xl shadow-pink-100">
+                <a href="https://www.instagram.com/artieprintz.shop/" target="_blank" class="social-card card p-8 flex items-center justify-between bg-gradient-to-br from-purple-600 via-pink-500 to-orange-400 text-white shadow-xl shadow-pink-100">
                     <div class="flex items-center gap-6">
                         <div class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
                             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
@@ -139,7 +139,7 @@
                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
                 </a>
 
-                <a href="https://example.com" target="_blank" class="social-card card p-8 flex items-center justify-between bg-indigo-600 text-white shadow-xl shadow-indigo-100">
+                <a href="https://artieprintz.vercel.app/" target="_blank" class="social-card card p-8 flex items-center justify-between bg-indigo-600 text-white shadow-xl shadow-indigo-100">
                     <div class="flex items-center gap-6">
                         <div class="w-16 h-16 bg-white/20 backdrop-blur-md rounded-2xl flex items-center justify-center">
                             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><line x1="2" x2="22" y1="12" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
@@ -304,7 +304,7 @@
     <footer class="fixed bottom-0 left-0 right-0 p-6 pointer-events-none">
         <div class="max-w-4xl mx-auto flex justify-center">
             <div class="bg-white/80 backdrop-blur-md px-6 py-2 rounded-full border border-white shadow-sm pointer-events-auto">
-                <p class="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">StallTrack v1.0</p>
+                <p class="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">ARTIEPRINTZ v1.0</p>
             </div>
         </div>
     </footer>
@@ -318,7 +318,7 @@
             console.error('Data error:', e);
             orders = [];
         }
-        const ADMIN_PASSWORD = "admin";
+        const ADMIN_PASSWORD = "artieadmin";
 
         function saveOrders() {
             localStorage.setItem('stall_orders', JSON.stringify(orders));

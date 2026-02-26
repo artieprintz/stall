@@ -155,7 +155,7 @@ export default function App() {
     <div className="min-h-screen bg-slate-50 text-slate-900 font-sans pb-20">
       {/* Navigation */}
       <nav className="max-w-4xl mx-auto p-6 flex justify-between items-center">
-        <h1 className="text-2xl font-black text-indigo-600 tracking-tighter">STALLTRACK</h1>
+        <h1 className="text-2xl font-black text-indigo-600 tracking-tighter">ARTIEPRINTZ</h1>
         <button 
           onClick={() => setView(view === 'customer' ? 'admin-login' : 'customer')}
           className="text-sm font-bold text-slate-400 hover:text-indigo-600 transition-colors uppercase tracking-widest"
@@ -582,7 +582,7 @@ export default function App() {
       <footer className="fixed bottom-0 left-0 right-0 p-6 pointer-events-none">
         <div className="max-w-4xl mx-auto flex justify-center">
           <div className="bg-white/80 backdrop-blur-md px-6 py-2 rounded-full border border-white shadow-sm pointer-events-auto">
-            <p className="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">StallTrack v1.0</p>
+            <p className="text-[10px] font-black text-slate-300 uppercase tracking-[0.4em]">ARTIEPRINTZ v1.0</p>
           </div>
         </div>
       </footer>
